@@ -1,0 +1,53 @@
+.profile-layout { max-width: 780px; margin: 0 auto; }
+.profile-main { display: flex; flex-direction: column; gap: 12px; }
+.profile-header-card { overflow: visible; }
+.profile-cover { height: 160px; background: linear-gradient(135deg, #0a66c2, #004182); position: relative; border-radius: var(--radius-md) var(--radius-md) 0 0; overflow: hidden; }
+.profile-cover img { width: 100%; height: 100%; object-fit: cover; }
+.profile-cover-placeholder { width: 100%; height: 100%; }
+.cover-upload-btn { position: absolute; bottom: 10px; right: 10px; background: rgba(0,0,0,0.5); color: white; border: none; border-radius: var(--radius-sm); padding: 6px 10px; cursor: pointer; display: flex; align-items: center; gap: 4px; font-size: 12px; }
+.cover-upload-btn:hover { background: rgba(0,0,0,0.7); }
+.profile-info-row { display: flex; align-items: flex-start; gap: 16px; padding: 0 24px 20px; flex-wrap: wrap; }
+.profile-avatar-wrap { position: relative; margin-top: -48px; }
+.profile-avatar-img { border: 4px solid var(--surface) !important; }
+.avatar-upload-btn { position: absolute; bottom: 4px; right: 4px; background: var(--surface); border: 1px solid var(--border); color: var(--text-secondary); border-radius: 50%; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: var(--shadow-sm); }
+.avatar-upload-btn:hover { background: var(--bg); }
+.profile-info { flex: 1; padding-top: 12px; min-width: 200px; }
+.profile-info h1 { font-size: 22px; font-weight: 700; }
+.profile-headline { font-size: 15px; color: var(--text-secondary); margin-top: 4px; }
+.profile-location { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+.profile-connections { font-size: 13px; color: var(--primary); font-weight: 600; margin-top: 6px; }
+.profile-actions { padding-top: 60px; display: flex; gap: 8px; }
+.profile-summary { padding: 0 24px 20px; border-top: 1px solid var(--border); padding-top: 16px; margin: 0 24px; }
+.profile-summary p { font-size: 14px; line-height: 1.7; color: var(--text-secondary); }
+
+.profile-tabs { display: flex; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); overflow: hidden; margin-bottom: 4px; }
+.profile-tab { flex: 1; padding: 14px; background: none; border: none; font-size: 14px; font-weight: 600; color: var(--text-secondary); cursor: pointer; transition: all var(--transition); border-bottom: 2px solid transparent; }
+.profile-tab.active { color: var(--primary); border-bottom-color: var(--primary); background: var(--primary-light); }
+.profile-tab:hover:not(.active) { background: var(--bg); }
+
+.profile-section { margin-bottom: 12px; }
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.section-header h2 { font-size: 18px; font-weight: 700; }
+.profile-item { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); position: relative; }
+.profile-item:last-child { border-bottom: none; }
+.profile-item-icon { font-size: 24px; flex-shrink: 0; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--bg); border-radius: var(--radius-sm); }
+.profile-item-content { flex: 1; }
+.profile-item-title { font-weight: 600; font-size: 15px; }
+.profile-item-sub { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+.profile-item-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.profile-item-desc { font-size: 13px; color: var(--text-secondary); margin-top: 6px; line-height: 1.5; }
+.item-delete-btn { position: absolute; top: 12px; right: 0; background: none; border: none; font-size: 18px; color: var(--text-muted); cursor: pointer; padding: 2px 6px; border-radius: 4px; }
+.item-delete-btn:hover { background: #fee2e2; color: #dc2626; }
+
+.skills-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-chip { display: inline-flex; align-items: center; gap: 6px; background: var(--primary-light); color: var(--primary); font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: var(--radius-full); }
+.skill-chip button { background: none; border: none; font-size: 15px; cursor: pointer; color: var(--primary); line-height: 1; padding: 0; }
+.skill-chip button:hover { color: var(--primary-dark); }
+
+/* Modal */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.modal-box { background: var(--surface); border-radius: var(--radius-lg); width: 100%; max-width: 520px; max-height: 90vh; overflow-y: auto; box-shadow: var(--shadow-lg); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px 16px; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--surface); }
+.modal-header h3 { font-size: 18px; font-weight: 700; }
+.modal-header button { background: none; border: none; font-size: 24px; cursor: pointer; color: var(--text-muted); line-height: 1; padding: 0 4px; }
+.modal-body { padding: 20px 24px 24px; }
